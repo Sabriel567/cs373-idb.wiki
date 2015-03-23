@@ -23,7 +23,7 @@
 	*list : all events that year 
 ***
 	*list : all countries that year 
-***
+
 ## games.html/&lt;id&gt; ##
 	img : host country banner
 ***
