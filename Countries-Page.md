@@ -17,6 +17,7 @@
 ## countries.html/&lt;id&gt;  ##
 	img : country banner
 ***
+	img : country flag
 	str : country name
 	int : total gold medals
 	int : total medals overall
@@ -43,7 +44,7 @@
 		for each event
 			int : total medals for event
 ***
-	*list : athletes
+	*list : all athletes
 
 ## countries.html/\<id\>/\<all_athletes\>  ##
 	form : search by name
@@ -51,4 +52,4 @@
 	form : search by game
 ***
 	list : sports
-		list : athletes
+		list : all athletes
