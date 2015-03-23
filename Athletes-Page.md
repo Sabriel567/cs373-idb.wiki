@@ -16,6 +16,7 @@
 ## athletes.html/&lt;id&gt; ##
 	img : athlete banner
 ***
+	img : athlete portrait
 	str : name
 	str : origin country
 	str : sport(s)
