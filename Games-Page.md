@@ -25,8 +25,9 @@
 	*list : all countries that year 
 
 ## games.html/&lt;id&gt; ##
-	img : host country banner
+	img : random event photo banner (from game) 
 ***
+	img : host country banner
 	str : hosting country
 	str : year
 ***
