@@ -1,4 +1,4 @@
-	img : stock banner
+`	img : stock banner`
 	list : featured games
 		for each game:
 			str : host country
