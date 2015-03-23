@@ -6,20 +6,20 @@
 			str : host country
 			img : host country banner
 			int : year
-			int : total medals won
+			int : total medals won (???)
 ***
 	list : featured athletes
 		for each athlete :
 			img : athlete portrait
-			txt : athlete name
-			txt : origin country 
+			str : athlete name
+			str : origin country 
 			int : total medals won
 			table: 
 				txt : game
 				txt : sport
 				txt : events
 				str : medal (G/S/B)
-***
+*** (Duplicate entry?)
 	list : featured games
 		for each game :
 			img : game image
