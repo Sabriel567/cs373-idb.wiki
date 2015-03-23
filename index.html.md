@@ -1,10 +1,12 @@
-`	img : stock banner`
+	img : stock banner
+***
 	list : featured games
 		for each game:
 			str : host country
 			img : host country banner
 			int : year
 			int : total medals won
+***
 	list : featured athletes
 		for each athlete :
 			img : athlete portrait
