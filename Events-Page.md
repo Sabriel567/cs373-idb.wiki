@@ -10,7 +10,7 @@
 	img : stock events banner
 ***
 	list : current world record
-		str : results
+		*str : results
 		img : athlete photo
 		str : athlete name
 		str : event
@@ -23,19 +23,19 @@
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
 
 		list : silver medalist
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
 
 		list : gold medalist
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
 ***
 	str : link to all medalists
 
@@ -48,16 +48,16 @@
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
 
 		list : silver medalist
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
 
 		list : gold medalist
 			img : athlete photo
 			str : athlete name
 			str : origin country
-			str : results
+			*str : results
