@@ -12,7 +12,7 @@
 			str : sport(s)
 			str : years participated
 			int : total medals won
-***
+
 ## athletes.html/&lt;id&gt; ##
 	img : athlete banner
 ***
