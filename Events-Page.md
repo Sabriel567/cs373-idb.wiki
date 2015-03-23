@@ -5,7 +5,6 @@
 		for each event : 
 			img : event image
 			str : event name
-***
 
 ## events.html/&lt;id&gt; ##
 	img : stock events banner
