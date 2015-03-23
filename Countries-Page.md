@@ -13,7 +13,7 @@
 			str : top medalists
 			int : total medals overall
 			int : number of athletes
-***
+
 ## countries.html/&lt;id&gt;  ##
 	img : country banner
 ***
