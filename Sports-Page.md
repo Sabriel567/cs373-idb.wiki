@@ -3,9 +3,7 @@
 ***
 	list : featured sports
 ***
-	list : summer sports
-***
-	list : winter sports
+	list : sports
 
 ## sports.html/&lt;id&gt; ##
 	img : sports banner
