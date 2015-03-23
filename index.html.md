@@ -18,12 +18,14 @@
 				txt : sport
 				txt : events
 				str : medal (G/S/B)
+***
 	list : featured games
 		for each game :
 			img : game image
 			txt : game name
 			str : world record result
 			str : remarkable occasion
+***
 	list : featured sports
 		for each sport :
 			img : sport image
@@ -39,8 +41,6 @@
 			int : total silver medals
 			int : total bronze medals
 			int : total athletes
-
-Contents:
-
-*  Have pool of featured pillar entries
-*  Pull random entry and display 
+***
+Featured items:
+*  Have a collection of top entries from which random entries will be pulled and display 
