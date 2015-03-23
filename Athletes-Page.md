@@ -5,8 +5,7 @@
 	form : search by country
 	form : search by game
 ***
-	(default list : featured athletes)
-	list : athletes
+	list : featured athletes
 		for each athlete: 
 			str : name
 			str : origin country
