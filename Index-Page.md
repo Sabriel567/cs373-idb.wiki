@@ -6,7 +6,6 @@
 			str : host country
 			img : host country banner
 			int : year
-			int : total medals won (???)
 ***
 	list : featured athletes
 		for each athlete :
