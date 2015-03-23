@@ -43,7 +43,9 @@
 			int : total gold
 			int : total silver
 			int : total bronze
-			* str : results
+			list : events
+				for each event :
+					str : results
 ***
 	list : top countries in game
 		for each country : 
