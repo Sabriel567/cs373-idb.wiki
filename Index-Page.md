@@ -18,14 +18,6 @@
 				txt : sport
 				txt : events
 				str : medal (G/S/B)
-*** 
-	(Duplicate entry?)
-	list : featured games
-		for each game :
-			img : game image
-			txt : game name
-			str : world record result
-			str : remarkable occasion
 ***
 	list : featured sports
 		for each sport :
