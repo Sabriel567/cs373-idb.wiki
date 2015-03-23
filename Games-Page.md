@@ -38,10 +38,12 @@
 ***
 	list : top athletes in game
 		for each athlete : 
+			str : athlete name 
+			str : represented country
 			int : total gold
 			int : total silver
 			int : total bronze
-			str : results
+			* str : results
 ***
 	list : top countries in game
 		for each country : 
