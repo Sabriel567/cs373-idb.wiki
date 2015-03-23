@@ -19,7 +19,8 @@
 				txt : sport
 				txt : events
 				str : medal (G/S/B)
-*** (Duplicate entry?)
+*** 
+(Duplicate entry?)
 	list : featured games
 		for each game :
 			img : game image
