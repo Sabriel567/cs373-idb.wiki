@@ -1,3 +1,4 @@
+## index.html
 	img : stock banner
 ***
 	list : featured games
