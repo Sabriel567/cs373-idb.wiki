@@ -21,6 +21,9 @@
 	list : women's events
 		str : event name
 ***
+	list : mixed events
+		str : event name
+***
 	*list : all athletes
 		for each athlete :
 			str : name
