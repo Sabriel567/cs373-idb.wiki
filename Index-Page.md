@@ -25,6 +25,7 @@
 			txt : sport name
 			int : total athletes
 			str : interesting fact
+***
 	list : featured countries
 		for each country :
 			img : banner
