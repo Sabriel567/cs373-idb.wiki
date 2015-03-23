@@ -17,6 +17,7 @@
 	img : athlete banner
 ***
 	img : athlete portrait
+	img : origin country banner
 	str : name
 	str : origin country
 	str : sport(s)
@@ -24,13 +25,20 @@
 	int : total medals won overall
 	*str : bio
 ***
-	list : top results
-		str : event
-		str : results
+	*list : top results
+		*str : event
+		*str : results
+***
+	list: top events
+		for each event
+			str : sport
+			str : event name
+			int : medals won (G/S/B)
+			
 ***
 	list : games participated
 		for each game:
 			list : countries represented
 			list : events
-			list : results
+			*list : results
 			list : medals won G/S/B
