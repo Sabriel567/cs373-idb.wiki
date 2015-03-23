@@ -1,3 +1,4 @@
+## games.html/&lt;id&gt; ##
 	img : host country banner
 ***
 	str : hosting country
