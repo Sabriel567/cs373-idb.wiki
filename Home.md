@@ -1,4 +1,4 @@
-# Welcome to the cs373-idb wiki!
+##### Welcome to the cs373-idb wiki!
 
 This wiki will serve to document both front end and back end implementations and answer any potential questions or concerns that may arise.
 
