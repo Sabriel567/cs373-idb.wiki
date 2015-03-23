@@ -38,7 +38,6 @@
 			str : results
 ***
 	str : link to all medalists
-***
 
 ## events.html/&lt;id&gt;/&lt;all_medalists&gt; ##
 	list : all medalists
