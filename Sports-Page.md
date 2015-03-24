@@ -8,13 +8,6 @@
 ## sports.html/&lt;id&gt; ##
 	img : sports banner
 ***
-	list : top medalists
-		for each medalist :
-			str : name
-			str : origin country
-			str : results
-			str : year
-***
 	list : men's events
 		str : event name
 ***
