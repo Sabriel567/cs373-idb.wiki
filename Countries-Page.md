@@ -9,7 +9,7 @@
 		for each country: 
 			img : country banner/flag
 			str : country name
-			str : years hosted
+			list : years hosted
 			str : top medalists
 			int : total medals overall
 			int : number of athletes
