@@ -8,4 +8,4 @@ Thanks guys! Happy coding!
 
 Eric
 
-'Current server address: 104.239.139.162:5000'
+' Current server address: 104.239.139.162:5000 '
