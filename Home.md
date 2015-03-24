@@ -7,5 +7,3 @@ This resource is for **us** and will aid communication within the team. Please c
 Thanks guys! Happy coding!
 
 Eric
-
-' Current server address: 104.239.139.162:5000 '
