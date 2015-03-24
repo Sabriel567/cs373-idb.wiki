@@ -9,12 +9,12 @@
 ## events.html/&lt;id&gt; ##
 	img : stock events banner
 ***
-	list : current world record
+	*list : current world record
 		*str : results
-		img : athlete photo
-		str : athlete name
-		str : event
-		str : country + year
+		*img : athlete photo
+		*str : athlete name
+		*str : event
+		*str : country + year
 ***
 	list : top medalists
 		str : game (includes country + year)
