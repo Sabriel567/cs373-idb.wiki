@@ -41,17 +41,17 @@
 			int : number of bronze
 
 
-(select o.year, a.first_name, a.last_name,
-sum(CASE WHEN (m.rank = 'Gold') THEN 1 ELSE 0 END) AS gold,
-sum(CASE WHEN (m.rank = 'Silver') THEN 1 ELSE 0 END) AS silver,
-sum(CASE WHEN (m.rank = 'Bronze') THEN 1 ELSE 0 END) AS bronze,
-count(1) as total
-from olympics as o
-join medals as m on m.olympic_id = o.id
-join athletes as a on a.id = m.athlete_id
-where country_id = 195
-group by o.year, a.first_name, a.last_name)
-order by year
+(select o.year, a.first_name, a.last_name,<br/>
+sum(CASE WHEN (m.rank = 'Gold') THEN 1 ELSE 0 END) AS gold,<br/>
+sum(CASE WHEN (m.rank = 'Silver') THEN 1 ELSE 0 END) AS silver,<br/>
+sum(CASE WHEN (m.rank = 'Bronze') THEN 1 ELSE 0 END) AS bronze,<br/>
+count(1) as total<br/>
+from olympics as o<br/>
+join medals as m on m.olympic_id = o.id<br/>
+join athletes as a on a.id = m.athlete_id<br/>
+where country_id = 195<br/>
+group by o.year, a.first_name, a.last_name)<br/>
+order by year<br/>
 
 ***
 	list : country's top events
