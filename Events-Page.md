@@ -56,7 +56,7 @@
 			str : origin country
 			*str : results
 
-		list : gold medalist
+		list : bronze medalist
 			img : athlete photo
 			str : athlete name
 			str : origin country
