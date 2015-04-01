@@ -263,3 +263,55 @@ def athlete_id(athlete_id):
     assert(rendered_page is not None)
 
     return rendered_page
+
+@app.route('/countries/')
+def countries(): 
+    """
+    renders countries.html with the requested database data
+    returns the rendered countries.html page
+    """
+    # Get a database session from SQLAlchemy
+    session = db.loadSession()
+
+    # featured countries - [{"country_id" : id, "country_name" : name, "years_hosted" : [{"olympic_id" : id, "olympic_year" : year}], 
+    #                        "num_medal" : total country medals, "num_medalist" : total country medalists}] 
+    featured_countries = []
+
+    # TODO: somehow get the olympic id with the olympic years
+
+    # all_countries - [{"country_id" : id, "country_name" : name, "years_hosted" : [{"olympic_id" : id, "olympic_year" : year}], 
+    #                   "num_medal" : total country medals, "num_athlete" : total country athletes}]
+    all_countries = []
+
+    countries = session.query(db.Country.id, 
+                                db.Country.name,  
+                                func.array_agg(distinct(db.Olympics.year)),
+                                func.count(db.Medal.id), 
+                                func.count(distinct(db.Medal.athlete_id)))\
+                                .select_from(db.Country)\
+                                .join(db.City)\
+                                .join(db.Olympics)\
+                                .join(db.Medal)\
+                                .group_by(db.Country.name, db.Country.id)\
+                                .all()
+
+    # pick top 3 countries for featured_countries
+    while len(featured_countries) < 3:
+        country = countries[randint(0, len(countries)) - 1]
+        if country not in featured_countries:
+            featured_countries.append({'country_id': country[0], 'country_name': country[1], 'years_hosted': {'olympic_year':y for y in country[2]}, 'num_medal': country[3], 'num_medalist':country[4]})
+    
+    for country in countries:
+        all_countries.append({'country_id': country[0], 'country_name': country[1], 'years_hosted': {'olympic_year':y for y in country[2]}, 'num_medal': country[3], 'num_athlete':country[4]}) 
+
+    # Close the database session from SQLAlchemy
+    session.close()
+
+    # Get the rendered page
+    rendered_page = render_template('countries.html',
+                            all_countries = all_countries,
+                            featured_countries = featured_countries)
+
+    assert(rendered_page is not None)
+
+    return rendered_page
