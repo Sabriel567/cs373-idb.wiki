@@ -265,7 +265,7 @@ def athlete_id(athlete_id):
     return rendered_page
 
 @app.route('/countries/')
-def countries(): 
+def countries():  
     """
     renders countries.html with the requested database data
     returns the rendered countries.html page
