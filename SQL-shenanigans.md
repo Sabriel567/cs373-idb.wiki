@@ -20,6 +20,23 @@ For the athletes query the following raw sql works:
 >     JOIN olympics ON olympics.id = medals.olympic_id  
 >     GROUP BY athletes.id, athletes.first_name || ' ' || athletes.last_name  
 
+
+    sql = session.query(
+                db.Athlete.id,
+                db.Athlete.first_name + ' ' + db.Athlete.last_name,
+                func.array_agg_cust(distinct(array([cast(db.Country.id, Text), db.Country.name]))),
+                func.array_agg_cust(distinct(array([cast(db.Sport.id, Text),db.Sport.name]))),
+                func.array_agg_cust(distinct(array([db.Olympics.id,db.Olympics.year]))),
+                func.count(db.Medal.id).label('total_medals'))\
+            .select_from(db.Athlete).join(db.Medal)\
+            .join(db.Country)\
+            .join(db.Event)\
+            .join(db.Sport)\
+            .join(db.Olympics)\
+            .group_by(db.Athlete.id,
+                db.Athlete.first_name + ' ' + db.Athlete.last_name)\
+            .all()
+
 The problem at the moment is sqlalchemy refuses to see the custom function so it will print out the sql above with along with the error 
 
     sqlalchemy.exc.ProgrammingError: (ProgrammingError) function array_agg_cust(text[]) does not exist
