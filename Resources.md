@@ -1,0 +1,1 @@
+[http://blogs.helion-prime.com/2010/10/21/full-text-search-with-several-tables-in-postgresql.html](http://blogs.helion-prime.com/2010/10/21/full-text-search-with-several-tables-in-postgresql.html)
